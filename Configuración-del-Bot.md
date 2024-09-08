@@ -1,6 +1,6 @@
-El archivo config.json define los parámetros de operación de PartesBot. Este archivo se encuentra en el directorio configurado (/Config). Si el archivo no existe al iniciar el bot, se generará automáticamente un config.json con todos los valores configurados a null.
+The `config.json` file defines the operational parameters of PartesBot. This file is located in the configured directory (`/Config`). If the file does not exist when the bot starts, a `config.json` with all values set to null will be automatically generated.
 
-### Estructura del config.json por Defecto
+### Default Structure of `config.json`
 ```json
 {
   "BOT": false,
@@ -11,14 +11,14 @@ El archivo config.json define los parámetros de operación de PartesBot. Este a
   "RESET": null
 }
 ```
-### Descripción de los Parámetros
-* `BOT` (boolean): Indica si el bot iniciará automáticamente (true) o permanecerá inactivo (false).
-* `NAME` (string): Define el nombre del usuario, por defecto null.
-* `ENTRY` (string): Hora de entrada registrada, por defecto null.
-* `EXIT` (string): Hora de salida registrada, por defecto null.
-* `REGISTRATION` (string): Hora de inicio automático del registro, por defecto null.
-* `RESET` (string): Hora a la que el bot finalizará el día, bloqueando modificaciones posteriores, por defecto null.
+### Description of Parameters
+* `BOT` (boolean): Indicates whether the bot will start automatically (true) or remain inactive (false).
+* `NAME` (string): Defines the user's name, default is null.
+* `ENTRY` (string): Registered entry time, default is null.
+* `EXIT` (string): Registered exit time, default is null.
+* `REGISTRATION` (string): Automatic start time for registration, default is null.
+* `RESET` (string): Time at which the bot will end the day, blocking further modifications, default is null.
 
-### Requisitos
-Éste debe ser configurado para iniciar el bot.
-Se puede configurar editando el archivo o desde el mismo Bot
+### Requirements
+
+This must be configured to start the bot. It can be configured by editing the file or directly from the bot itself.
