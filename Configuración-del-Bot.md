@@ -1,5 +1,3 @@
-## Configuración del Bot
-
 El archivo config.json define los parámetros de operación de PartesBot. Este archivo se encuentra en el directorio configurado (~/Config). Si el archivo no existe al iniciar el bot, se generará automáticamente un config.json con todos los valores configurados a null.
 
 ### Estructura del config.json por Defecto
