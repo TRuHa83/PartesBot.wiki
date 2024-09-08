@@ -20,9 +20,9 @@ To use PartesBot, you will need:
 
 Here are the main sections of this wiki to help you set up and use PartesBot:
 
-* [Bot Configuration](https://github.com/TRuHa83/PartesBot/wiki/Configuraci%C3%B3n-del-Bot): Details on the config.json file and how to adjust it.
-* [Bot Deployment](https://github.com/TRuHa83/PartesBot/wiki/Despliegue-del-Bot): Instructions for deploying PartesBot using Docker and Docker Compose.
-* [Usage Guide](https://github.com/TRuHa83/PartesBot/wiki/Modo-de-uso): A guide on how to start and use the bot, including available menus and options.
+* [Bot Configuration](Bot-configuration): Details on the config.json file and how to adjust it.
+* [Bot Deployment](Bot-Deployment): Instructions for deploying PartesBot using Docker and Docker Compose.
+* [Usage Guide](How-to-use): A guide on how to start and use the bot, including available menus and options.
 
 ## Contribution
 
