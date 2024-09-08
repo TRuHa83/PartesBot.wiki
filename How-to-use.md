@@ -15,7 +15,7 @@ Clicking this button will display configuration options:
 
 ![imagen](https://github.com/user-attachments/assets/f161f633-3bbc-4d71-a773-9a1a35748b5f)
 
-By clicking each option, you will be able to enter values according to the documentation.
+By clicking each option, you will be able to enter values according to the [documentation](https://github.com/TRuHa83/PartesBot/wiki/Bot-configuration).
 
 ## Main Menu
 
