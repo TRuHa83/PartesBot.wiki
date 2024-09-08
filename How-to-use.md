@@ -8,7 +8,7 @@ When you start the bot, you will be presented with a menu offering the options "
 This will allow you to configure the necessary parameters before fully starting the bot.
 
 ### Start
-Starts the bot according to the configured settings and displays the main menu.
+Starts the bot according to the configured settings and displays the [main menu](How-to-use#main-menu).
 
 ### Settings
 Clicking this button will display configuration options:
