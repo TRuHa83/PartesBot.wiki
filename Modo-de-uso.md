@@ -1,34 +1,34 @@
-PartesBot presenta un menú interactivo al iniciar. Aquí te explicamos qué esperar y cómo utilizar el bot.
+PartesBot presents an interactive menu upon startup. Here's what to expect and how to use the bot.
 
-## Inicio
-Al iniciar el bot, se te mostrará un menú con las opciones "Empezar" o "Ajustes".
+## Startup
+When you start the bot, you will be presented with a menu offering the options "Start" or "Settings".
 
 ![imagen](https://github.com/user-attachments/assets/2fa47ef3-9224-4adb-9eef-a52d232df2a4)
 
-Esto te permitirá configurar los parámetros necesarios antes de iniciar el bot.
+This will allow you to configure the necessary parameters before fully starting the bot.
 
-### Empezar
-inicia el bot según los ajustes establecidos y muestra el siguiente menú.
+### Start
+Starts the bot according to the configured settings and displays the main menu.
 
-### Ajustes
-Al pulsar el boton mostrará las opciones de configuración:
+### Settings
+Clicking this button will display configuration options:
 
 ![imagen](https://github.com/user-attachments/assets/f161f633-3bbc-4d71-a773-9a1a35748b5f)
 
-Al pulsar en cada se le dará la opción de introducir cada valor según documentación.
+By clicking each option, you will be able to enter values according to the documentation.
 
-## Menú principal
+## Main Menu
+
 ![imagen](https://github.com/user-attachments/assets/f2c364e9-fd66-4156-9a2a-46f80d58b3c8)
 
-### Registro
-Al pulsar inicia el proceso de registro.
-Se le preguntará donde ha estado, y en base a los datos de configuración, se le preguntará la hora de salida.
+### Register
+Clicking this option starts the registration process. You will be asked where you have been, and based on the configuration data, you will be prompted for the exit time.
 
-### Archivos
-Muestra los archivos creados a lo largo de las semanas.
+### Files
+Displays the files created throughout the weeks.
 
-### Ajustes
-Da opción a cambiar los ajustes anteriormente comentado. Para confirmar cambios necesario detener el bot.
+### Settings
+Provides the option to change the previously mentioned settings. To confirm changes, you need to stop the bot.
 
-### Salir
-Detiene el bot
+### Exit
+Stops the bot.
