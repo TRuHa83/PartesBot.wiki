@@ -1,5 +1,3 @@
-## Introduction
-
 PartesBot is a Telegram bot designed to automate and simplify the daily reporting process at work. This bot facilitates the recording of daily data through interactions on Telegram, saving time and effort in managing reports.
 
 ## Key Features
