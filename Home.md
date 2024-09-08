@@ -1,3 +1,3 @@
 Welcome to the PartesBot wiki!
 
-currently under construction
+Currently under construction
