@@ -1,5 +1,3 @@
-# Despliegue del Bot
-
 PartesBot se puede desplegar fácilmente utilizando Docker, lo que permite una instalación rápida y una ejecución en un entorno controlado y replicable. A continuación, se detallan los pasos necesarios para desplegar el bot utilizando Docker y Docker Compose.
 
 ## Requisitos 
