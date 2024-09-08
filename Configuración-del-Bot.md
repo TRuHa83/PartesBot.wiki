@@ -18,3 +18,7 @@ El archivo config.json define los parámetros de operación de PartesBot. Este a
 * `EXIT` (string): Hora de salida registrada, por defecto null.
 * `REGISTRATION` (string): Hora de inicio automático del registro, por defecto null.
 * `RESET` (string): Hora a la que el bot finalizará el día, bloqueando modificaciones posteriores, por defecto null.
+
+### Requisitos
+Éste debe ser configurado para iniciar el bot.
+Se puede configurar editando el archivo o desde el mismo Bot
