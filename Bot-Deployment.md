@@ -18,6 +18,10 @@ services:
       - TZ=Europe/Madrid
       - TOKEN=[your_token_bot]
       - CHATID=[your_chat_id_bot]
+      - INTRA_USER=[your_user_intratime]
+      - INTRA_PASS=[your_pass_intratime]
+      - LATITUDE=[your_latitude]
+      - LONGITUDE=[your_longitude]
     volumes:
       - ~/Config:/Config
       - ~/Documents:/Documents
