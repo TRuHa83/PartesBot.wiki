@@ -33,6 +33,10 @@ services:
 * `TZ=Europe/Madrid`: Defines the timezone of the container, set to Madrid's timezone in this case.
 * `TOKEN`: The token for your Telegram bot, which allows authentication and connection with the bot. Replace this with your specific token.
 * `CHATID`: The Telegram chat ID where the bot will operate. This value should be adjusted to the relevant chat.
+* `INTRA_USER`: Your Intratime login (username or email) used to start the session.
+* `INTRA_PASS`: Your Intratime password for the session.
+* `LATITUDE`: Decimal latitude of the location where the check-in/out will be made (e.g., 40.4168 for central Madrid).
+* `LONGITUDE`: Decimal longitude of that location (e.g., -3.7038).
 
 ### Volumes
 
